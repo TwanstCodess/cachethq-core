@@ -1,8 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node init && vite build --watch",
-    "build": "node init && vite build",
+    "dev": "vite build --watch",
+    "build": "vite build",
     "fix:eslint": "eslint --ext .js,.vue resources/js/ --fix",
     "fix:prettier": "prettier --write resources/js/**/*.{js,vue}"
   },
